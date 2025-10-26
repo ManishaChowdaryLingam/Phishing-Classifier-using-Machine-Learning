@@ -1,0 +1,25 @@
+{
+    "rules": [
+      {
+        "id": "block_phishing_links_1",
+        "action": {
+          "type": "block"
+        },
+        "condition": {
+          "urlFilter": "||example-phishing-link1.com",
+          "resourceTypes": ["main_frame"]
+        }
+      },
+      {
+        "id": "block_phishing_links_2",
+        "action": {
+          "type": "block"
+        },
+        "condition": {
+          "urlFilter": "||example-phishing-link2.com",
+          "resourceTypes": ["main_frame"]
+        }
+      }
+    ]
+  }
+  
